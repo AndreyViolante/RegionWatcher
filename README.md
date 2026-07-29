@@ -56,21 +56,27 @@ Arquitetura MVVM simples: `MainViewModel` expõe `StateFlow`s lidos pela UI Comp
 
 ### Opção B — linha de comando
 
-Este repositório não inclui o binário `gradle-wrapper.jar` (arquivo binário). Gere-o uma vez
-com um Gradle já instalado na máquina e depois use o wrapper normalmente:
+O Gradle Wrapper (`gradlew`, `gradlew.bat` e `gradle/wrapper/gradle-wrapper.jar`) já está
+incluído no repositório, então não é preciso ter Gradle instalado — só um JDK 17.
 
 ```bash
 cd RegionWatcher
-gradle wrapper --gradle-version 8.7   # gera gradlew, gradlew.bat e o wrapper.jar
-./gradlew assembleDebug               # compila o APK de debug
+export JAVA_HOME=/caminho/para/jdk-17          # no Windows: set JAVA_HOME=C:\...\jdk-17
+echo "sdk.dir=/caminho/para/Android/Sdk" > local.properties   # crie o arquivo local.properties
+./gradlew assembleDebug                        # compila o APK de debug
 ```
+
+No Windows (PowerShell/cmd), use `gradlew.bat` no lugar de `./gradlew`.
+
+O `local.properties` não é versionado (está no `.gitignore`) porque aponta para o caminho do
+SDK na sua máquina — crie o seu apontando para onde o Android SDK está instalado
+(ex: `sdk.dir=C:\\Users\\SEU_USUARIO\\AppData\\Local\\Android\\Sdk` no Windows, ou
+`sdk.dir=/home/SEU_USUARIO/Android/Sdk` no Linux).
 
 O APK gerado fica em `app/build/outputs/apk/debug/app-debug.apk`.
 
-> **Nota:** este projeto foi escrito neste ambiente sem acesso a um Android SDK/Gradle
-> instalados, então o código não pôde ser compilado localmente para validação. A estrutura,
-> as APIs usadas e as versões de dependências foram conferidas manualmente, mas revise o
-> primeiro build com atenção a eventuais ajustes de versão de SDK/AGP no seu ambiente.
+> Este projeto foi compilado e testado com sucesso (`assembleDebug`) usando JDK 17,
+> Gradle 8.7, Android Gradle Plugin 8.5.2 e SDK compileSdk/targetSdk 35.
 
 ## Permissões usadas
 
