@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ícone do app: um olho estilizado dentro de um retângulo de seleção, remetendo ao "watcher" de região -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M24,24 L84,24 L84,84 L24,84 Z"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="4"
+        android:fillAlpha="0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,38C40.19,38 28.42,46.53 24,58.5C28.42,70.47 40.19,79 54,79C67.81,79 79.58,70.47 84,58.5C79.58,46.53 67.81,38 54,38ZM54,71.5C46.27,71.5 40,65.23 40,57.5C40,49.77 46.27,43.5 54,43.5C61.73,43.5 68,49.77 68,57.5C68,65.23 61.73,71.5 54,71.5ZM54,49C48.48,49 44,53.48 44,59C44,64.52 48.48,69 54,69C59.52,69 64,64.52 64,59C64,53.48 59.52,49 54,49Z" />
+</vector>

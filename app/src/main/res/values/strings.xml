@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RegionWatcher</string>
+
+    <!-- Tela principal -->
+    <string name="main_title">RegionWatcher</string>
+    <string name="permissions_section_title">Permissões</string>
+    <string name="permission_overlay">Sobrepor a outros apps</string>
+    <string name="permission_overlay_granted">Concedida</string>
+    <string name="permission_overlay_missing">Necessária para selecionar a região</string>
+    <string name="permission_notifications">Notificações</string>
+    <string name="permission_notifications_granted">Concedida</string>
+    <string name="permission_notifications_missing">Necessária para alertas</string>
+    <string name="permission_battery">Ignorar otimização de bateria</string>
+    <string name="permission_battery_granted">Concedida</string>
+    <string name="permission_battery_missing">Recomendada para evitar que o serviço seja encerrado</string>
+    <string name="btn_grant">Conceder</string>
+
+    <string name="region_section_title">Região monitorada</string>
+    <string name="region_not_set">Nenhuma região selecionada</string>
+    <string name="region_set_format">Região: (%1$d, %2$d) — %3$d×%4$d px</string>
+    <string name="btn_select_region">Selecionar região</string>
+
+    <string name="btn_start_monitoring">Iniciar monitoramento</string>
+    <string name="btn_stop_monitoring">Parar monitoramento</string>
+    <string name="monitoring_status_running">Monitorando…</string>
+    <string name="monitoring_status_stopped">Parado</string>
+    <string name="error_select_region_first">Selecione uma região antes de iniciar o monitoramento</string>
+    <string name="error_grant_permissions_first">Conceda as permissões necessárias antes de continuar</string>
+
+    <string name="btn_settings">Configurações</string>
+
+    <!-- Tela de configurações -->
+    <string name="settings_title">Configurações</string>
+    <string name="settings_capture_interval">Intervalo de captura</string>
+    <string name="settings_capture_interval_value">%1$.1f s por frame</string>
+    <string name="settings_sensitivity">Sensibilidade</string>
+    <string name="settings_sensitivity_value">%1$d%%</string>
+    <string name="settings_debounce">Debounce entre alertas</string>
+    <string name="settings_debounce_value">%1$d s</string>
+    <string name="settings_alert_type">Tipo de alerta</string>
+    <string name="alert_type_vibrate">Só vibrar</string>
+    <string name="alert_type_sound">Só som</string>
+    <string name="alert_type_both">Vibrar e tocar som</string>
+    <string name="btn_back">Voltar</string>
+
+    <!-- Overlay de seleção -->
+    <string name="overlay_confirm">Confirmar</string>
+    <string name="overlay_cancel">Cancelar</string>
+
+    <!-- Notificações -->
+    <string name="service_channel_name">Monitoramento em segundo plano</string>
+    <string name="service_channel_description">Notificação persistente enquanto o RegionWatcher monitora a tela</string>
+    <string name="service_notification_title">RegionWatcher ativo</string>
+    <string name="service_notification_text">Monitorando a região selecionada</string>
+    <string name="alert_channel_name">Alertas de mudança</string>
+    <string name="alert_channel_description">Notificações disparadas quando a região monitorada muda</string>
+    <string name="alert_notification_title">Mudança detectada</string>
+    <string name="alert_notification_text">A região monitorada foi alterada</string>
+
+    <string name="capture_permission_denied">Permissão de captura de tela negada</string>
+</resources>
