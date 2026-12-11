@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- Não incluímos regras específicas: o DataStore de preferências é pequeno e pode ser restaurado normalmente -->
+</full-backup-content>
