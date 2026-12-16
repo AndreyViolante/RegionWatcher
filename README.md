@@ -41,7 +41,7 @@ Arquitetura MVVM simples: `MainViewModel` expõe `StateFlow`s lidos pela UI Comp
 ## Requisitos para compilar
 
 - Android Studio (Koala ou mais recente) ou o Gradle standalone com **JDK 17**.
-- SDK do Android instalado com `compileSdk = 35` / `targetSdk = 35` (Android 15), `minSdk = 26`.
+- SDK do Android instalado com `compileSdk = 35` / `targetSdk = 35` (Android 15), `minSdk = 23`.
 
 ## Compilando
 
@@ -51,7 +51,7 @@ Arquitetura MVVM simples: `MainViewModel` expõe `StateFlow`s lidos pela UI Comp
 2. O Android Studio detecta que falta o JAR do Gradle Wrapper e oferece para gerá-lo
    automaticamente (ou baixa a versão do Gradle declarada em
    `gradle/wrapper/gradle-wrapper.properties`, Gradle 8.7). Aceite e aguarde o sync.
-3. Rode o app em um dispositivo/emulador com Android 8.0 (API 26) ou superior — para testar
+3. Rode o app em um dispositivo/emulador com Android 6.0 (API 23) ou superior — para testar
    a captura de tela é necessário um dispositivo real ou emulador com suporte a MediaProjection.
 
 ### Opção B — linha de comando
@@ -64,6 +64,7 @@ cd RegionWatcher
 export JAVA_HOME=/caminho/para/jdk-17          # no Windows: set JAVA_HOME=C:\...\jdk-17
 echo "sdk.dir=/caminho/para/Android/Sdk" > local.properties   # crie o arquivo local.properties
 ./gradlew assembleDebug                        # compila o APK de debug
+./gradlew testDebugUnitTest                    # testes unitários do dHash
 ```
 
 No Windows (PowerShell/cmd), use `gradlew.bat` no lugar de `./gradlew`.

@@ -41,7 +41,14 @@ object DHash {
         if (scaled !== source) {
             scaled.recycle()
         }
+        return hashFromLuminance(luminance)
+    }
 
+    /** Parte do dHash que não depende do Android: recebe a imagem 9x8 já em escala de cinza. */
+    internal fun hashFromLuminance(luminance: IntArray): Long {
+        require(luminance.size == HASH_WIDTH * HASH_HEIGHT) {
+            "Esperado ${HASH_WIDTH * HASH_HEIGHT} pixels, recebido ${luminance.size}"
+        }
         var hash = 0L
         var bitIndex = 0
         for (y in 0 until HASH_HEIGHT) {
